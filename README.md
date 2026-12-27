@@ -1,46 +1,20 @@
-# TCC
+# The Campus Chronicles
 
-[![Node.js](https://img.shields.io/badge/Node.js-16.x-green.svg)](https://nodejs.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Angular Version](https://img.shields.io/badge/Angular-v14-red)](https://angular.io/)
-[![Built with Tailwind CSS](https://img.shields.io/badge/Built_with-Tailwind_CSS-blueviolet?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Built with TypeScript](https://img.shields.io/badge/Built_with-TypeScript-blue?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+![Angular](https://img.shields.io/badge/Angular-16324f?style=flat) ![Express](https://img.shields.io/badge/Express-126e65?style=flat) ![Tailwind](https://img.shields.io/badge/Tailwind-455a79?style=flat)
 
-TCC (The Campus Chronicles): it is a clone website of the adgips Socity.Built using Angular, Tailwind CSS, Express, Node.js, and more.
+A student publication landing page with a rotating campus gallery and an Express server scaffold.
 
-## Installation
+![Featured campus artwork](client/src/assets/Tcc1.webp)
 
-To get started, follow these steps:
+## Getting started
 
-1. Clone this repository to your local machine.
+Copy `server/.env.example` to `server/.env` and configure MongoDB for the API scaffold. The blog and mail routers are placeholders. For just the website use `cd client && bun install --frozen-lockfile && bun run start`.
 
-```bash
-git clone https://github.com/haroonsaifi17/Tcc.git && cd Tcc
+Use Bun and Node.js from the repository root.
+
+```sh
+bun run setup
+bun run dev
 ```
 
-2. tInstall project dependencies using npm
-
-```bash
-npm install && npm run install
-```
-
-## Usage
-
-To run the app, use the following command:
-
-```bash
-npm run dev
-```
-
-The client app will be accessible at [http://localhost:4200](http://localhost:4200).
-
-The server will be accessible at [http://localhost:4020](http://localhost:4020).
-
-### Contribution:
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any suggestions, bug fixes, or improvements.
-
-### License:
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+Visit [localhost:4200](http://localhost:4200).
