@@ -29,8 +29,14 @@ export class HeroSectionComponent implements OnInit {
       imageAlt: 'Img1.jpg',
     },
   ]
+  private timer?: number
+  ngOnDestroy(): void {
+    window.clearInterval(this.timer)
+  }
   ngOnInit(): void {
-     setInterval(()=>{
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+
+     this.timer = window.setInterval(()=>{
        this.onNextClick()
      },4000)
   }
